@@ -5,3 +5,5 @@ Sitemap: https://boboseong.github.io/AgeShelf/sitemap.xml
 Sitemap: https://boboseong.github.io/AgeShelf/sitemap-main.xml
 Sitemap: https://boboseong.github.io/AgeShelf/sitemap-books.xml
 Sitemap: https://ageshelf.janggi.one/sitemap.xml
+Sitemap: https://ageshelf.janggi.one/sitemap-main.xml
+Sitemap: https://ageshelf.janggi.one/sitemap-books.xml
