@@ -4,3 +4,4 @@ Allow: /
 Sitemap: https://boboseong.github.io/AgeShelf/sitemap.xml
 Sitemap: https://boboseong.github.io/AgeShelf/sitemap-main.xml
 Sitemap: https://boboseong.github.io/AgeShelf/sitemap-books.xml
+Sitemap: https://ageshelf.janggi.one/sitemap.xml
